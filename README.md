@@ -90,6 +90,22 @@ I am a **Computer Engineering undergraduate** at the **University of Sri Jayewar
 - **Focus areas:** Computer Security, Cloud Computing, Advanced Operating Systems, Parallel Programming, Distributed Systems, AI, Robotics, and Embedded Systems
 - **AWS Academy Graduate:** Cloud Foundations
 
+## My Developer Evolution 🚀
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pinsara23/github-developer-evolution/main/generated/developer-dashboard.svg" alt="Developer Evolution Dashboard" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pinsara23/github-developer-evolution/main/generated/developer-city.svg" alt="My Evolving Developer City" width="100%" />
+</p>
+
+<p align="center">
+  <i>My developer journey visualized through GitHub activity, XP, levels, achievements, and an evolving pixel-art city.</i>
+</p>
+
+---
+
 ## GitHub Activity
 
 <p align="center">
