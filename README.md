@@ -19,7 +19,7 @@
 
 ## About Me
 
-I am a **Computer Engineering undergraduate** at the **University of Sri Jayewardenepura**, with a minor in **High Performance Computing** (GPA **3.85 / 4.00**, Dean's List). I enjoy building systems that connect software, artificial intelligence, robotics, embedded hardware, and cloud technologies.
+I am a **Computer Engineering undergraduate** at the **University of Sri Jayewardenepura**, with a minor in **High Performance Computing**. I enjoy building systems that connect software, artificial intelligence, robotics, embedded hardware, and cloud technologies.
 
 - 🤖 Developing robot-control and motion-planning applications with **ROS 2, MoveIt 2, Gazebo, and Python**
 - 🧠 Building computer-vision and reinforcement-learning projects with **PyTorch, Ultralytics YOLO, and OpenCV**
