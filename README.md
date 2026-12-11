@@ -9,33 +9,44 @@
   <a href="https://github.com/pinsara23">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <!-- Add your exact LinkedIn profile URL below, then remove this comment.
-  <a href="https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN-SLUG/">
+  <a href="https://www.linkedin.com/in/pinsara-sarathchandra-02527640a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  -->
+  <a href="https://pinsara-protfolio-website.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
 ## About Me
 
-I am a **Computer Engineering undergraduate** at the **University of Sri Jayewardenepura**, with a minor in **High Performance Computing**. I enjoy building systems that connect software, artificial intelligence, robotics, embedded hardware, and cloud technologies.
+I am a **Computer Engineering undergraduate** at the **University of Sri Jayewardenepura**, with a minor in **High Performance Computing** (GPA **3.85 / 4.00**, Dean's List). I enjoy building systems that connect software, artificial intelligence, robotics, embedded hardware, and cloud technologies.
 
 - 🤖 Developing robot-control and motion-planning applications with **ROS 2, MoveIt 2, Gazebo, and Python**
 - 🧠 Building computer-vision and reinforcement-learning projects with **PyTorch, Ultralytics YOLO, and OpenCV**
 - ⚙️ Creating embedded and IoT systems with **ESP32, sensors, RFID, load cells, and servo control**
-- 🌐 Designing secure backend systems with **FastAPI, Spring Boot, PostgreSQL, JWT, and Docker**
+- 🌐 Designing secure backend and distributed systems with **FastAPI, Spring Boot, PostgreSQL, RabbitMQ, Redis, and Docker**
+- ☸️ Deploying services on **Kubernetes (k3s)** with **GitHub Actions** CI/CD
+- 🔐 Contributing to open source: merged PR to **OWASP CycloneDX** (software supply-chain security)
 - ☁️ Exploring **distributed systems, cloud computing, cybersecurity, and high-performance computing**
 
 ## Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
+| [**Distributed Chat**](https://github.com/pinsara23/distributed-chat-application) | End-to-end encrypted chat across 3 FastAPI servers, with a transactional outbox, idempotent consumers, Redis Pub/Sub routing and X25519 + AES-256-GCM encryption. 74 tests, deployed on Kubernetes. | Python, FastAPI, PostgreSQL, RabbitMQ, Redis, React, TypeScript, Kubernetes |
+| [**MealBridge Food Redistribution Platform**](https://github.com/pinsara23/MealBridge) | Spring Boot backend with 53 REST endpoints, row-locked donation claims, geospatial search, real-time notifications, and a Flask-based machine-learning service. | Java, Spring Boot, PostgreSQL, PostGIS, Flask, WebSockets, Docker |
 | [**UR5e ROS 2 Robotic Arm Control**](https://github.com/pinsara23/ur5e-ros2-gazebo) | Controls a simulated six-DOF UR5e using trajectory actions, real-time joint feedback, collision checking, and motion planning. | Python, ROS 2 Jazzy, MoveIt 2, Gazebo Harmonic, RViz, ros2_control |
+| [**Adaptive CPU–GPU Video Processing**](https://github.com/pinsara23/adaptive-cpu-gpu-scheduler) | HPC project: a video pipeline with a GPU auto-tuner and a measurement-based scheduler that decides which stages run on the CPU or GPU. *(in progress)* | C++, CUDA, OpenCV, CMake |
+| [**Student Authentication & Attendance System**](https://github.com/pinsara23/StudentAuthenticationService) | Three-service backend architecture with independent PostgreSQL databases, JWT authentication, role-based access control, and attendance workflows. | Python, FastAPI, SQLAlchemy, PostgreSQL, JWT, RBAC, Docker |
+| [**Wheelie**](https://github.com/pinsara23/wheelie) | GTA-style radial "weapon wheel" window switcher for Linux. *(in progress)* | Rust |
 | **Smart PAW Automated Pet Feeder** | Closed-loop food-dispensing system with dual load cells, RFID access, keypad input, LCD feedback, threshold stopping, and anti-jam recovery. | ESP32, C++, HX711, PCA9685, RFID, I2C, Servo Control |
-| **Student Authentication & Attendance System** | Three-service backend architecture with independent PostgreSQL databases, JWT authentication, role-based access control, and attendance workflows. | Python, FastAPI, SQLAlchemy, PostgreSQL, JWT, RBAC, Docker |
-| [**MealBridge Food Redistribution Platform**](https://github.com/pinsara23/MealBridge) | Food-donation platform combining a Spring Boot backend, geospatial data, real-time communication, and a Flask-based machine-learning service. | Java, Spring Boot, PostgreSQL, PostGIS, Flask, WebSockets, Docker |
-| **Custom Object Detection** | Trained a two-class YOLO model on a custom 100-image bottle-and-cup dataset, achieving **0.93056 mAP@50** and **0.71032 mAP@50-95**. | Python, PyTorch, Ultralytics YOLO, OpenCV, Conda |
 | **Computer-Vision Rubik's Cube Solver** | Connects OpenCV-based cube-state detection and solution visualization to an ESP32-controlled multi-servo mechanism. | Python, OpenCV, Three.js, ESP32, PCA9685, Servo Control |
+
+## Open Source
+
+| Project | Contribution | Status |
+|---|---|---|
+| [**OWASP CycloneDX**](https://github.com/CycloneDX/cyclonedx-python) (cyclonedx-python) | Built a reproducible local-Git test helper so commit hashes match on Windows, macOS and Linux, and extended SBOM test coverage for VCS dependencies across an 18-job CI matrix. | [![Merged](https://img.shields.io/badge/PR_%231163-merged-8250df?style=flat-square&logo=github)](https://github.com/CycloneDX/cyclonedx-python/pull/1163) |
 
 <!-- Replace the unlinked project titles above with exact repository links when available. -->
 
@@ -44,7 +55,7 @@ I am a **Computer Engineering undergraduate** at the **University of Sri Jayewar
 ### Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,dart,flutter" alt="Programming languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,rust,ts,js,dart,flutter" alt="Programming languages and frameworks" />
 </p>
 
 `SQL`
@@ -52,10 +63,10 @@ I am a **Computer Engineering undergraduate** at the **University of Sri Jayewar
 ### Backend, Databases & APIs
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,spring,flask,postgres,docker" alt="Backend and database technologies" />
+  <img src="https://skillicons.dev/icons?i=fastapi,spring,flask,postgres,redis,rabbitmq,react" alt="Backend and database technologies" />
 </p>
 
-`SQLAlchemy` `REST APIs` `PostGIS` `JWT` `RBAC` `Microservices` `WebSockets`
+`SQLAlchemy` `REST APIs` `PostGIS` `JWT` `RBAC` `Microservices` `WebSockets` `Transactional Outbox` `E2EE`
 
 ### AI, Machine Learning & Computer Vision
 
@@ -73,6 +84,7 @@ I am a **Computer Engineering undergraduate** at the **University of Sri Jayewar
   <img src="https://img.shields.io/badge/Gazebo-FFB71B?style=flat-square&logo=gazebo&logoColor=black" alt="Gazebo" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
 </p>
 
 `RViz` `ros2_control` `Motion Planning` `Trajectory Control` `I2C` `SPI` `RFID` `HX711` `PCA9685`
@@ -80,12 +92,12 @@ I am a **Computer Engineering undergraduate** at the **University of Sri Jayewar
 ### Development & DevOps
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,docker,vscode,anaconda" alt="Development and DevOps tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,docker,kubernetes,nginx,aws,vscode" alt="Development and DevOps tools" />
 </p>
 
 ## Education & Focus Areas
 
-- **Bachelor of Engineering (Honours), Major in Computer Engineering**
+- **Bachelor of Engineering (Honours), Major in Computer Engineering** · University of Sri Jayewardenepura
 - **Minor:** High Performance Computing
 - **Focus areas:** Computer Security, Cloud Computing, Advanced Operating Systems, Parallel Programming, Distributed Systems, AI, Robotics, and Embedded Systems
 - **AWS Academy Graduate:** Cloud Foundations
